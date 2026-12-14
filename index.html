@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sherin Sebastien | Aspiring Software Developer</title>
+  <meta name="description" content="Personal portfolio of Sherin Sebastien, first-year B.Tech Computer Science and Engineering student at Amal Jyothi Engineering College, Kerala, India." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================== NAVIGATION BAR ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-badge">SS</span>
+        <span>Sherin<span class="lavender-text">.dev</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#experience" class="nav-link">Activities</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== 1. HOME / HERO SECTION ======================== -->
+    <section id="home" class="hero section">
+      <div class="hero-glow glow-1" aria-hidden="true"></div>
+      <div class="hero-glow glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>B.Tech CSE &bull; Semester 1 &bull; Amal Jyothi Engineering College</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="lavender-text">Sherin Sebastien</span>
+          </h1>
+
+          <h2 class="hero-subtitle">Aspiring Software Developer</h2>
+
+          <p class="hero-description">
+            I am a first-year B.Tech Computer Science and Engineering student at
+            <strong>Amal Jyothi Engineering College</strong>, Kerala, India. Passionate about
+            programming, technology, creativity, and building innovative software solutions.
+          </p>
+
+          <div class="hero-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Kerala, India</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> Amal Jyothi Engineering College</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-compass"></i> Explore My Work
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-regular fa-envelope"></i> Contact Me
+            </a>
+            <button type="button" id="download-cv-btn" class="btn btn-outline">
+              <i class="fa-solid fa-download"></i> Download CV
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-img-wrapper">
+              <img
+                src="assets/profile-placeholder.svg"
+                alt="Sherin Sebastien - B.Tech CSE Student"
+                class="profile-img"
+                id="profile-img"
+              />
+            </div>
+            <div class="profile-badge badge-top">
+              <i class="fa-solid fa-code"></i>
+              <span>B.Tech CSE</span>
+            </div>
+            <div class="profile-badge badge-bottom">
+              <i class="fa-solid fa-trophy"></i>
+              <span>SIH Participant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 2. ABOUT ME SECTION ======================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Passionate <span class="lavender-text">CS Student</span></h2>
+          <p class="section-subtitle">
+            Blending programming, creativity, and innovation to solve real-world problems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Sherin Sebastien</strong>, a first-year B.Tech Computer Science and Engineering
+              student at <strong>Amal Jyothi Engineering College</strong>, Kerala, India. I have a deep
+              interest in programming, emerging technologies, creativity, and continuous innovation.
+            </p>
+            <p>
+              My journey began with a curiosity for how software works, which led me to learn C, Python,
+              HTML, and CSS. I enjoy collaborating on team projects, participating in hackathons like the
+              Smart India Hackathon (SIH), and building practical solutions.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <h4>Educational Background</h4>
+                <p>Currently pursuing B.Tech in CSE (Semester 1) at Amal Jyothi Engineering College after completing Higher Secondary at GHSS Ulikkal.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div>
+                <h4>Personal Interests</h4>
+                <p>Software development, UI/UX creativity, smart IoT concepts, algorithmic problem solving, and tech workshops.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <div>
+                <h4>Career Goals</h4>
+                <p>To grow into a versatile Software Developer who builds impactful, user-centric, and sustainable applications.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. EDUCATION SECTION ======================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">My <span class="lavender-text">Education</span></h2>
+          <p class="section-subtitle">
+            Academic milestones and qualifications.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge">Present &bull; Semester 1</span>
+              <h3>B.Tech – Computer Science and Engineering</h3>
+              <p class="timeline-org">
+                <i class="fa-solid fa-building-columns"></i> Amal Jyothi Engineering College, Kerala
+              </p>
+              <p class="timeline-desc">
+                Building a strong foundation in computer science, programming in C and Python,
+                problem solving, and collaborative engineering.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge">Higher Secondary</span>
+              <h3>Higher Secondary Education (Class XII)</h3>
+              <p class="timeline-org">
+                <i class="fa-solid fa-school"></i> GHSS Ulikkal
+              </p>
+              <p class="timeline-desc">
+                Completed higher secondary studies with a focus on Mathematics, Physics, and Computer Science.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge">Secondary</span>
+              <h3>SSLC (Class X)</h3>
+              <p class="timeline-org">
+                <i class="fa-solid fa-school"></i> St John Baptist E.M.H.S.S
+              </p>
+              <p class="timeline-desc">
+                Completed Secondary School Leaving Certificate with dedication to academics and extracurriculars.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. TECHNICAL SKILLS SECTION ======================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical <span class="lavender-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Core programming languages, web technologies, and interpersonal strengths.
+          </p>
+          <button class="btn btn-outline btn-sm add-item-btn" data-modal="skill-modal">
+            <i class="fa-solid fa-plus"></i> Add Skill
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Rendered dynamically from data.js + localStorage -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. PROJECTS SECTION ======================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured <span class="lavender-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Academic and personal projects. You can add, edit, or remove projects anytime.
+          </p>
+          <button class="btn btn-outline btn-sm add-item-btn" id="open-add-project-btn">
+            <i class="fa-solid fa-plus"></i> Add New Project
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Rendered dynamically from data.js + localStorage -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. ACHIEVEMENTS SECTION ======================== -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Milestones</span>
+          <h2 class="section-title">Key <span class="lavender-text">Achievements</span></h2>
+          <p class="section-subtitle">
+            Hackathons, academic honors, technical competitions, and workshops.
+          </p>
+          <button class="btn btn-outline btn-sm add-item-btn" data-modal="achievement-modal">
+            <i class="fa-solid fa-plus"></i> Add Achievement
+          </button>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid">
+          <!-- Rendered dynamically from data.js + localStorage -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 7. CERTIFICATES SECTION ======================== -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">My <span class="lavender-text">Certificates</span></h2>
+          <p class="section-subtitle">
+            Verified courses, workshops, and participation certificates.
+          </p>
+          <button class="btn btn-outline btn-sm add-item-btn" data-modal="certificate-modal">
+            <i class="fa-solid fa-upload"></i> Add / Upload Certificate
+          </button>
+        </div>
+
+        <div class="certificates-grid" id="certificates-grid">
+          <!-- Rendered dynamically from data.js + localStorage -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 8. EXPERIENCE & ACTIVITIES SECTION ======================== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Involvement</span>
+          <h2 class="section-title">Experience &amp; <span class="lavender-text">Activities</span></h2>
+          <p class="section-subtitle">
+            Hackathons, workshops, technical events, college activities, and volunteering.
+          </p>
+        </div>
+
+        <div class="activities-grid" id="activities-grid">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 9. CONTACT ME SECTION ======================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact <span class="lavender-text">Me</span></h2>
+          <p class="section-subtitle">
+            Let's connect for collaborations, projects, or learning opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Let's Connect</h3>
+            <p>
+              I'm always open to discussing technology, student projects, hackathons, and new ideas.
+              Feel free to reach out via email or connect on LinkedIn and GitHub.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:sherinsebastien@gmail.com" class="contact-link-card">
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">sherinsebastien@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/sherinsebastien" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/sherinsebastien</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/sherinsebastien" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/sherinsebastien</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Your Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-badge">SS</span>
+        <div>
+          <strong>Sherin Sebastien</strong>
+          <p>B.Tech CSE Student &bull; Amal Jyothi Engineering College</p>
+        </div>
+      </div>
+
+      <div class="footer-socials">
+        <a href="mailto:sherinsebastien@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/sherinsebastien" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/sherinsebastien" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="current-year"></span> Sherin Sebastien. Crafted with passion in Kerala, India.</p>
+    </div>
+  </footer>
+
+  <!-- ======================== MODALS ======================== -->
+  <!-- Certificate Viewer Modal -->
+  <div class="modal" id="cert-viewer-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="viewer-title">Certificate Preview</h3>
+        <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body viewer-body" id="viewer-body"></div>
+    </div>
+  </div>
+
+  <!-- Add Skill Modal -->
+  <div class="modal" id="skill-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Add New Skill</h3>
+        <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-body modal-form" id="add-skill-form">
+        <div class="form-group">
+          <label for="skill-name-input">Skill Name</label>
+          <input type="text" id="skill-name-input" required placeholder="e.g., JavaScript" />
+        </div>
+        <div class="form-group">
+          <label for="skill-cat-input">Category</label>
+          <input type="text" id="skill-cat-input" required placeholder="e.g., Web Development" />
+        </div>
+        <div class="form-group">
+          <label for="skill-desc-input">Short Description</label>
+          <textarea id="skill-desc-input" rows="3" required placeholder="Briefly describe your experience..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Save Skill</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add / Edit Project Modal -->
+  <div class="modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="project-modal-title">Add New Project</h3>
+        <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-body modal-form" id="add-project-form">
+        <input type="hidden" id="proj-edit-id" value="" />
+        <div class="form-group">
+          <label for="proj-title">Project Title</label>
+          <input type="text" id="proj-title" required placeholder="e.g., Smart Waste Management System" />
+        </div>
+        <div class="form-group">
+          <label for="proj-category">Category</label>
+          <select id="proj-category">
+            <option value="Academic Project">Academic Project</option>
+            <option value="Personal Project">Personal Project</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="proj-desc">Description</label>
+          <textarea id="proj-desc" rows="3" required placeholder="Brief description of what the project does..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="proj-tech">Technologies (comma-separated)</label>
+          <input type="text" id="proj-tech" required placeholder="e.g., Python, HTML, CSS" />
+        </div>
+        <div class="form-group">
+          <label for="proj-github">GitHub URL</label>
+          <input type="url" id="proj-github" placeholder="https://github.com/sherinsebastien/..." />
+        </div>
+        <div class="form-group">
+          <label for="proj-image">Project Image (optional)</label>
+          <input type="file" id="proj-image" accept="image/*" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Save Project</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Achievement Modal -->
+  <div class="modal" id="achievement-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Add Achievement</h3>
+        <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-body modal-form" id="add-achievement-form">
+        <div class="form-group">
+          <label for="ach-title">Title</label>
+          <input type="text" id="ach-title" required placeholder="e.g., Coding Contest Finalist" />
+        </div>
+        <div class="form-group">
+          <label for="ach-category">Category</label>
+          <select id="ach-category">
+            <option value="Hackathon">Hackathon</option>
+            <option value="Academic">Academic</option>
+            <option value="Competition">Competition</option>
+            <option value="Workshop">Workshop</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="ach-date">Date / Year</label>
+          <input type="text" id="ach-date" required placeholder="e.g., 2026" />
+        </div>
+        <div class="form-group">
+          <label for="ach-desc">Description</label>
+          <textarea id="ach-desc" rows="3" required placeholder="Details about the achievement..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Save Achievement</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Certificate Modal -->
+  <div class="modal" id="certificate-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Add / Upload Certificate</h3>
+        <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-body modal-form" id="add-certificate-form">
+        <div class="form-group">
+          <label for="cert-title">Certificate Name</label>
+          <input type="text" id="cert-title" required placeholder="e.g., Python for Everybody" />
+        </div>
+        <div class="form-group">
+          <label for="cert-org">Issuing Organization</label>
+          <input type="text" id="cert-org" required placeholder="e.g., Coursera / NPTEL" />
+        </div>
+        <div class="form-group">
+          <label for="cert-date">Date</label>
+          <input type="text" id="cert-date" required placeholder="e.g., November 2026" />
+        </div>
+        <div class="form-group">
+          <label for="cert-file">Certificate Image or PDF</label>
+          <input type="file" id="cert-file" accept="image/*,application/pdf" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Save Certificate</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
